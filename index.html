@@ -63,7 +63,7 @@ article{background:#FFFFFF;border:2px solid #0D1240;border-radius:14px;padding:2
       <p>Researching 20 states' rules by hand was slow and could miss details.</p>
       <p>Built an AI agent pipeline, now in production, that cut the time to draft one state's rules from about two days by hand to under 10 minutes, at about $2 per draft. Reviewers use its chat page to start drafts and approve changes.</p>
       <p>Added guardrails against AI-invented values: every value's quote is checked against its cited source page, failed checks are sent back to the AI for automatic fixes, and a person approves every draft.</p>
-      <p>Designed AI monitoring so the team could troubleshoot fast and stay within the client's budget: per-call token costs, Slack failure alerts, and budget and success-rate alerts. Added after 4 AI failures went unnoticed in production, its Slack alerts caught 2 more the same night.</p>
+      <p>Designed AI monitoring after 4 AI failures went unnoticed in production. It tracked token costs per call and sent alerts for failures, budget limits, and success rates. Slack alerts caught 2 more failures that night.</p>
       <p>Built an evaluation suite for the AI chat agent: 20 golden cases that check tool use, safety rules, and answer grounding, scored by an LLM judge.</p>
       <div class="nums"><div><b>~2 days → ~20 min</b><span>per state draft</span></div><div><b>~$2</b><span>per draft</span></div><div><b>2</b><span>more AI failures caught the same night</span></div></div>
     </article>
@@ -83,13 +83,13 @@ article{background:#FFFFFF;border:2px solid #0D1240;border-radius:14px;padding:2
       <div class="tag">CMU capstone · platform</div>
       <h2>Observability and delivery</h2>
       <p>Designed and built observability on OpenTelemetry, so the team can switch monitoring tools in a config file without changing app code.</p>
-      <p>Built Git-driven ArgoCD deploys on AWS EKS. The CI pipeline runs tests at about 88% line coverage and blocks the image build when a test or the SonarQube quality gate fails.</p>
+      <p>Built GitOps deployments on AWS EKS with Argo CD. The CI pipeline runs tests with about 88% line coverage. It blocks the image build if a test or the SonarQube quality gate fails.</p>
       <div class="nums"><div><b>3</b><span>backend changes, 0 app code changes</span></div><div><b>~88%</b><span>line coverage</span></div></div>
     </article>
     <article>
       <div class="tag">CMU course project · Jan–Apr 2026</div>
       <h2>Up Next movie recommender</h2>
-      <p>Owned production observability for a recommender serving ~1M simulated users: Grafana dashboards and Prometheus alerting for data quality, drift, and latency.</p>
+      <p>Owned observability for a movie recommender serving about 1 million simulated users. Used Grafana dashboards and Prometheus alerts to track data quality, drift, and latency.</p>
       <p>Wrote the unit and offline/online evaluation test suite (pytest) for the recommendation pipeline.</p>
       <div class="nums"><div><b>~1M</b><span>simulated users</span></div></div>
     </article>
