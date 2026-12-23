@@ -64,7 +64,7 @@ article{background:#FFFFFF;border:2px solid #0D1240;border-radius:14px;padding:2
       <p>Added checks for values the AI made up. Each value's quote is checked against its cited source page, and failed checks go back to the AI to fix automatically. A person approves every draft.</p>
       <p>Built AI monitoring for production. It records the estimated cost of each AI call and sends a Slack alert when an AI task fails. After 4 failures went unnoticed, the new alerts caught 2 more that night.</p>
       <p>Built an evaluation suite for the AI chat agent: 20 golden cases that check tool use, safety rules, and answer grounding, scored by an LLM judge.</p>
-      <div class="nums"><div><b>~2 days → ~20 min</b><span>per state draft</span></div><div><b>~$2</b><span>per draft</span></div><div><b>2</b><span>more AI failures caught the same night</span></div></div>
+      <div class="nums"><div><b>~2 days → under 10 min</b><span>per state draft</span></div><div><b>~$2</b><span>per draft</span></div><div><b>2</b><span>more AI failures caught the same night</span></div></div>
     </article>
     <article>
       <div class="tag">CMU capstone · team</div>
@@ -83,12 +83,12 @@ article{background:#FFFFFF;border:2px solid #0D1240;border-radius:14px;padding:2
       <h2>Observability and delivery</h2>
       <p>Designed and built observability on OpenTelemetry, so the team can switch monitoring tools in a config file without changing app code.</p>
       <p>Built GitOps deployments on AWS EKS with Argo CD. The CI pipeline runs tests with about 88% line coverage. It blocks the image build if a test or the SonarQube quality gate fails.</p>
-      <div class="nums"><div><b>3</b><span>backend changes, 0 app code changes</span></div><div><b>~88%</b><span>line coverage</span></div></div>
+      <div class="nums"><div><b>~88%</b><span>line coverage</span></div></div>
     </article>
     <article>
       <div class="tag">CMU course project · Jan–Apr 2026</div>
       <h2>Up Next movie recommender</h2>
-      <p>Owned observability for a movie recommender serving about 1 million simulated users. Used Grafana dashboards and Prometheus alerts to track data quality, drift, and latency.</p>
+      <p>Owned observability for a movie recommender serving about 1 million simulated users. Used Prometheus and Grafana to track data quality, drift, and latency, with alerts for outages and bad data.</p>
       <p>Wrote the unit and offline/online evaluation test suite (pytest) for the recommendation pipeline.</p>
       <div class="nums"><div><b>~1M</b><span>simulated users</span></div></div>
     </article>
@@ -96,13 +96,13 @@ article{background:#FFFFFF;border:2px solid #0D1240;border-radius:14px;padding:2
       <div class="tag">Lite-On Technology · 2019–2022</div>
       <h2>Equipment Management System</h2>
       <p>Proposed, designed, and built an Equipment Management System (EMS) in C# and ASP.NET MVC that replaced paper maintenance forms and loaded machine data into SQL Server. It cut machine downtime by 30% and saved about $170K a year.</p>
-      <div class="nums"><div><b>−30%</b><span>machine downtime</span></div><div><b>5M TWD</b><span>saved a year</span></div></div>
+      <div class="nums"><div><b>−30%</b><span>machine downtime</span></div><div><b>~$170K</b><span>saved a year</span></div></div>
     </article>
     <article>
       <div class="tag">Foxsemicon · Lite-On · Dewei · Cooler Master</div>
       <h2>Eight years at manufacturers</h2>
       <p>MES and internal systems in C# and .NET at three manufacturers and one MES vendor in Taiwan and China.</p>
-      <div class="nums"><div><b>95%</b><span>MES adoption in month 1 (Cooler Master)</span></div><div><b>+20%</b><span>line efficiency (Dewei)</span></div><div><b>+10%</b><span>product yield, new factories (Cooler Master)</span></div></div>
+      <div class="nums"><div><b>95%</b><span>MES adoption in month 1 (Cooler Master)</span></div><div><b>+20%</b><span>line efficiency at one client (Dewei)</span></div><div><b>+10%</b><span>product yield, new factories (Cooler Master)</span></div></div>
     </article>
   </div>
 </div>
